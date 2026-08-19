@@ -62,7 +62,8 @@ input_data_scaled=scaler.transform(input_data)
 prediction=model.predict(input_data_scaled)
 prediction_prob=prediction[0][0]
 
+st.write(f'Churn Probability: {prediction_prob:.2f}')
 if prediction_prob > 0.5:
-    print('The customer is likely to churn')
+    st.write('The customer is likely to churn')
 else:
-    print('The customer is not likely to churn')
+    st.write('The customer is not likely to churn')
